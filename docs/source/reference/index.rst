@@ -44,6 +44,8 @@ Segmentation (external)
    mrseg
    mrseg_nii
    mrseg_batch
+   impactseg
+   gnc_kidney
 
 
 Mapping

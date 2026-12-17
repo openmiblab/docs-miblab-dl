@@ -10,6 +10,7 @@ Case-by-case prediction
    :maxdepth: 1
    
    plot_kidney_dixon
+   plot_kidney_dixon_axial
    plot_rsf_dixon
    plot_kidney_compartments_dixon
 
@@ -33,6 +34,7 @@ External
    
    plot_totseg
    plot_mrseg
+   plot_impactseg
 
 
 Preprocessing
