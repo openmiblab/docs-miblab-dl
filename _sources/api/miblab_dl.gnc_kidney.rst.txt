@@ -1,0 +1,10 @@
+﻿miblab\_dl.gnc\_kidney
+======================
+
+
+.. currentmodule:: miblab_dl
+
+
+
+.. autofunction:: gnc_kidney
+
